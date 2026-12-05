@@ -48,5 +48,5 @@ First-year **B.Tech CSE (AI)** student at **Vedam School of Technology, Gurugram
 Open to collaborating on web projects, hackathons, and startup ideas.
 
 - **Portfolio:** [your-portfolio-link.com](https://my-portfolio-whw5.onrender.com)
-- **LinkedIn:** [linkedin.com/in/your-handle](linkedin.com/in/akshayjais)
-- **Email:** [your.email@example.com](akshayjais2007@gmail.com)
+- **LinkedIn:** [linkedin.com/in/your-actual-handle](https://www.linkedin.com/in/akshayjais)
+- **Email:** [your.actual@email.com](mailto:akshayjais2007@gmail.com)
